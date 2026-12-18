@@ -4,7 +4,7 @@
 
 A wearable that watches for falls, inactivity and abnormal heart rate, and sends live data to a phone over Bluetooth Low Energy. The firmware runs on an ESP32-based Deneyap board; the phone app is written in Flutter.
 
-I designed and built the whole project for the CDTP course, where it was registered as Group 100.
+I designed and built the whole project for the CDTP course, where it was registered as Group 100. This repository was previously named `cdtp_gr100`.
 
 > This is a student prototype, not a medical or certified safety device.
 

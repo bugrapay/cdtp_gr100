@@ -4,7 +4,7 @@
 
 Düşmeyi, hareketsizliği ve anormal nabzı izleyen, verileri Bluetooth Low Energy ile telefona canlı gönderen bir giyilebilir cihaz. Cihaz yazılımı ESP32 tabanlı bir Deneyap kartında çalışır, telefon uygulaması Flutter ile yazıldı.
 
-Projenin tamamını CDTP dersi için tek başıma tasarlayıp yaptım; derste Grup 100 olarak kayıtlıydı.
+Projenin tamamını CDTP dersi için tek başıma tasarlayıp yaptım; derste Grup 100 olarak kayıtlıydı. Bu reponun eski adı `cdtp_gr100`.
 
 > Bu bir öğrenci prototipidir; tıbbi cihaz veya sertifikalı güvenlik ekipmanı değildir.
 
